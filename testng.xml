@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name= "OrangeHRM Suite">
+<test name = "Login Functionality Tests">
+<classes>
+<class name= "com.orangehrm.tests.D15LogintoOHRM_DDF">
+</class>
+</classes>
+</test>
+</suite>
